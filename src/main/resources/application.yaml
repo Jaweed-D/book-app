@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: bookapi
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: jaweed
+    password: Cavid62699293
+  jpa:
+    show-sql: false
+
+
+server:
+  servlet:
+    context-path: /my-book-app
